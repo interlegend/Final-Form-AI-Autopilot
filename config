@@ -1,0 +1,7 @@
+[DEFAULT]
+user=ocid1.user.oc1..aaaaaaaae6mktqk6jd75a75o3dzaz7n3s44vm3p2t2vowki2rotzpokwegvq
+fingerprint=92:00:35:69:7e:aa:39:b9:a8:79:b1:c3:c9:15:09:94
+key_file=C:\Users\sakth\.oci\oracle_api_key.pem
+tenancy=ocid1.tenancy.oc1..aaaaaaaablzgff4d4yxnp337vdj7cgbt4bttf7dpinfvot5wtg2gswonftta
+region=ap-mumbai-1
+pass_phrase=baddu
